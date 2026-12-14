@@ -1,0 +1,22 @@
+....................................................................ssss [ 64%]
+sssssssssssssssssssssssssssssssssssssss                                  [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.5-final-0 ________________
+
+Name                   Stmts   Miss  Cover   Missing
+----------------------------------------------------
+copilot/__init__.py        0      0   100%
+copilot/api.py            60     23    62%   31-44, 50, 53-54, 57-62
+copilot/diagnosis.py      61      1    98%   42
+copilot/mock_sap.py       16      0   100%
+copilot/scenarios.py      25      0   100%
+copilot/store.py          81     34    58%   17, 40, 51-53, 55-56, 60-63, 65-68, 70-76, 78, 80-92
+copilot/workflow.py       57     41    28%   14-32, 39-42, 44-64
+----------------------------------------------------
+TOTAL                    300     99    67%
+=========================== short test summary info ============================
+SKIPPED [40] tests/test_integration.py:21: could not import 'langgraph': No module named 'langgraph'
+SKIPPED [1] tests/test_integration.py:45: could not import 'psycopg': No module named 'psycopg'
+SKIPPED [1] tests/test_integration.py:64: could not import 'psycopg': No module named 'psycopg'
+SKIPPED [1] tests/test_integration.py:74: could not import 'psycopg': No module named 'psycopg'
+68 passed, 43 skipped in 0.95s

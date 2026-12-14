@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: copilot
+      POSTGRES_PASSWORD: local-demo-password
+      POSTGRES_DB: copilot
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U copilot -d copilot']
+      interval: 2s
+      timeout: 3s
+      retries: 20
+    volumes: [pgdata:/var/lib/postgresql/data]
+  sap:
+    build: .
+    command: [uvicorn, 'copilot.mock_sap:app', '--host', '0.0.0.0', '--port', '8001']
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://copilot:local-demo-password@postgres:5432/copilot
+      SAP_URL: http://sap:8001
+      REVIEWER_KEY: ${REVIEWER_KEY:?Set REVIEWER_KEY in .env}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      sap:
+        condition: service_started
+    ports: ['127.0.0.1:8000:8000']
+volumes:
+  pgdata:

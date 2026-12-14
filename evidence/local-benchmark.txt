@@ -1,0 +1,32 @@
+{
+  "scope": "mock HTTP API + deterministic diagnosis + in-memory reference store; NOT LangGraph or PostgreSQL integration",
+  "cases": 40,
+  "accuracy": 1.0,
+  "per_class": {
+    "API_UNAVAILABLE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "MISSING_RECORD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "STOCK_SHORTAGE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 14
+    }
+  },
+  "macro_f1": 1.0,
+  "approved": 30,
+  "denied": 10,
+  "tickets": 30,
+  "tickets_before_approval": 0,
+  "tickets_after_denial": 0,
+  "diagnosis_p95_ms": 2.4898629999370314
+}

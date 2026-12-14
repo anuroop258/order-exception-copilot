@@ -1,0 +1,354 @@
+{
+  "scope": "mock HTTP API + deterministic diagnosis + in-memory reference store; NOT LangGraph or PostgreSQL integration",
+  "cases": 40,
+  "accuracy": 1.0,
+  "per_class": {
+    "API_UNAVAILABLE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "MISSING_RECORD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "STOCK_SHORTAGE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 14
+    }
+  },
+  "macro_f1": 1.0,
+  "approved": 30,
+  "denied": 10,
+  "tickets": 30,
+  "tickets_before_approval": 0,
+  "tickets_after_denial": 0,
+  "diagnosis_p95_ms": 2.4898629999370314,
+  "results": [
+    {
+      "order_id": "SO-0001",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0002",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0003",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0004",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0005",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0006",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0007",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0008",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0009",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0010",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0011",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0012",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0013",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0014",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0015",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0016",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0017",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0018",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0019",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0020",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0021",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0022",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0023",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0024",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0025",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0026",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0027",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0028",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0029",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0030",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": true,
+      "ticket_before_approval": false,
+      "ticket_after_decision": true
+    },
+    {
+      "order_id": "SO-0031",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": false,
+      "ticket_before_approval": false,
+      "ticket_after_decision": false
+    },
+    {
+      "order_id": "SO-0032",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": false,
+      "ticket_before_approval": false,
+      "ticket_after_decision": false
+    },
+    {
+      "order_id": "SO-0033",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": false,
+      "ticket_before_approval": false,
+      "ticket_after_decision": false
+    },
+    {
+      "order_id": "SO-0034",
+      "expected": "STOCK_SHORTAGE",
+      "predicted": "STOCK_SHORTAGE",
+      "approved": false,
+      "ticket_before_approval": false,
+      "ticket_after_decision": false
+    },
+    {
+      "order_id": "SO-0035",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": false,
+      "ticket_before_approval": false,
+      "ticket_after_decision": false
+    },
+    {
+      "order_id": "SO-0036",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": false,
+      "ticket_before_approval": false,
+      "ticket_after_decision": false
+    },
+    {
+      "order_id": "SO-0037",
+      "expected": "MISSING_RECORD",
+      "predicted": "MISSING_RECORD",
+      "approved": false,
+      "ticket_before_approval": false,
+      "ticket_after_decision": false
+    },
+    {
+      "order_id": "SO-0038",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": false,
+      "ticket_before_approval": false,
+      "ticket_after_decision": false
+    },
+    {
+      "order_id": "SO-0039",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": false,
+      "ticket_before_approval": false,
+      "ticket_after_decision": false
+    },
+    {
+      "order_id": "SO-0040",
+      "expected": "API_UNAVAILABLE",
+      "predicted": "API_UNAVAILABLE",
+      "approved": false,
+      "ticket_before_approval": false,
+      "ticket_after_decision": false
+    }
+  ]
+}
